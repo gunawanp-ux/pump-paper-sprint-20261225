@@ -1,5 +1,7 @@
 # Pump Paper Sprint — Momentum With Proof
 
+[![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b)
+
 ![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b/gunawanp-ux/pump-paper-sprint-20261225/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b/gunawanp-ux/pump-paper-sprint-20261225/reward.svg)
 
